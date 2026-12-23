@@ -1,6 +1,11 @@
 ---
 // src/components/home/ProjectsPreview.astro
 import { Image } from 'astro:assets';
+
+// This file lives at src/components/home/ProjectsPreview.astro
+//   ../      -> src/components/
+//   ../../   -> src/
+//   ../../assets/ -> src/assets/   ✅
 import windowAssembly from '../../assets/csm_h_prj_01_window_assembly_and_airtable.jpg';
 import panelBuild from '../../assets/csm_h_prj_02_ul_panel_build.jpg';
 ---
@@ -26,8 +31,6 @@ import panelBuild from '../../assets/csm_h_prj_02_ul_panel_build.jpg';
           <Image
             src={windowAssembly}
             alt="Automated conveyor system with window assembly and Airtable integration"
-            widths={[600, 900, 1200]}
-            sizes="(max-width: 900px) 100vw, 50vw"
             loading="lazy"
           />
 
@@ -46,14 +49,12 @@ import panelBuild from '../../assets/csm_h_prj_02_ul_panel_build.jpg';
 
           <Image
             src={panelBuild}
-            alt="Panel build interior"
-            widths={[600, 900, 1200]}
-            sizes="(max-width: 900px) 100vw, 50vw"
+            alt="UL panel build interior"
             loading="lazy"
           />
 
           <div class="overlay-content">
-            <h3>Panel Build</h3>
+            <h3>UL Panel Build</h3>
           </div>
         </div>
       </a>
